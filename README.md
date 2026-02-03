@@ -1,16 +1,16 @@
 ## Hi there 👋
 
-<!--
-**dhansen4204/dhansen4204** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Cytometry in R - Starter questions
 
-Here are some ideas to get you started:
+- Location: Augusta, GA, USA
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Favorite fluorophore: PerCP (just kidding).... Alexa 647
+
+- Previous coding experience: Very light java script editing
+
+- What I hope to get from this course: A new way to analyze flow cytometry data
+
+### Traditional Profile
+to be updated later
+
+
